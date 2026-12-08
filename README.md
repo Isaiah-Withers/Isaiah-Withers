@@ -138,9 +138,18 @@ Earned during U.S. Navy Information Systems Technician A-School at Information W
 
 ## Projects
 
-### Home Network Security Assessment
+### [Home Network Analysis Lab](https://github.com/Isaiah-Withers/Network-Analysis-Lab)
 
-Conducted an independent home network security assessment using a portable Kali Linux environment to identify active hosts, enumerate network services, analyze network traffic, research potential vulnerabilities, and verify evidence integrity.
+A hands-on cybersecurity project using a persistent Kali Linux USB
+to assess my home network, identify active hosts and services,
+analyze network traffic, research potential vulnerabilities, and
+verify file integrity.
+
+**Tools Used:** Kali Linux, Nmap, tcpdump, SearchSploit, curl,
+nslookup, SHA-256
+
+**Skills:** Network discovery, packet analysis, vulnerability
+research, Linux troubleshooting, and evidence integrity verification.
 
 **Tools:** Kali Linux, Nmap, tcpdump, SearchSploit, SHA-256
 
