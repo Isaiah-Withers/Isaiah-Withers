@@ -102,7 +102,7 @@ Industry-recognized cybersecurity certification validating knowledge of security
 
 - Meets legacy DoD 8570 IAT Level II certification requirements.
 
-### Cisco CCNA: Introduction to Networks
+### Cisco CCNA: Introduction to Networks (Completion Badge)
 
 **Earned:** 2023
 
