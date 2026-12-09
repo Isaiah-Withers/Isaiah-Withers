@@ -138,6 +138,7 @@ Earned during U.S. Navy Information Systems Technician A-School at Information W
 
 ## Projects
 
+### [Kali Linux | Persistent Live USB Deployment](https://github.com/Isaiah-Withers/Kali-Linux-Persistent-Live-USB-Deployment)
 ### [Home Network Analysis Lab](https://github.com/Isaiah-Withers/Network-Analysis-Lab)
 
 A hands-on cybersecurity project using a persistent Kali Linux USB
