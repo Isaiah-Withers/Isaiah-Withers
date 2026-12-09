@@ -188,7 +188,7 @@ Practiced security operations workflows in a simulated SOC environment, investig
 
 ## Projects in Development
 
-- Microsoft Azure SIEM and Log Analysis Lab
+- Build a portable digital forensics and incident response toolkit
 
 ---
 
