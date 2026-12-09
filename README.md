@@ -138,7 +138,23 @@ Earned during U.S. Navy Information Systems Technician A-School at Information W
 
 ## Projects
 
-### [Kali Linux | Persistent Live USB Deployment](https://github.com/Isaiah-Withers/Kali-Linux-Persistent-Live-USB-Deployment)
+### [Kali Linux Persistent Live USB Deployment](https://github.com/Isaiah-Withers/Kali-Linux-Persistent-Live-USB-Deployment)
+
+A hands-on deployment project documenting the steps I followed to
+create a bootable Kali Linux USB drive with persistent storage.
+This configuration allows for offline use, portability, and
+operation without modifying internal storage devices. This project
+also serves as a beginner-friendly tutorial for others looking
+to create their own portable Linux environment.
+
+**Tools Used:** Kali Linux, Rufus, qBittorrent, PowerShell,
+fdisk, SHA-256, ext4, BIOS/UEFI
+
+**Skills Demonstrated:** Operating system deployment, Linux
+administration, disk partitioning, filesystem configuration,
+cryptographic integrity verification, firmware configuration,
+system troubleshooting, and technical documentation.
+
 ### [Home Network Analysis Lab](https://github.com/Isaiah-Withers/Network-Analysis-Lab)
 
 A hands-on cybersecurity project using a persistent Kali Linux USB
@@ -149,12 +165,10 @@ verify file integrity.
 **Tools Used:** Kali Linux, Nmap, tcpdump, SearchSploit, curl,
 nslookup, SHA-256
 
-**Skills:** Network discovery, packet analysis, vulnerability
-research, Linux troubleshooting, and evidence integrity verification.
-
-**Tools:** Kali Linux, Nmap, tcpdump, SearchSploit, SHA-256
-
-**Skills Demonstrated:** Network reconnaissance, service enumeration, packet analysis, vulnerability research, evidence handling, and technical documentation.
+**Skills Demonstrated:** Network reconnaissance, host discovery,
+service enumeration, packet analysis, vulnerability research,
+Linux troubleshooting, evidence integrity verification, and
+technical documentation.
 
 ### Introduction to SIEM - TryHackMe
 
